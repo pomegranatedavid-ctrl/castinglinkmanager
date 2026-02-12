@@ -1,0 +1,7 @@
+{
+  "name": "CastingLink Manager",
+  "description": "A casting coordination management tool for Riyadh-based agencies, featuring actor databases, project matching, overtime management, and WhatsApp integration.",
+  "requestFramePermissions": [
+    "clipboard-read"
+  ]
+}
